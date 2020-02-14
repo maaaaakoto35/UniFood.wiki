@@ -1,0 +1,69 @@
+# マージの仕方
+### 個人のブランチをpullする
+$ git pull origin charging/<>
+
+### 変更を追加する
+$ git add .
+$ git commit -m "[ブランチ名] 変更点"
+$ git push origin charging/<>
+変更点の例) fix index, add sql.......
+
+### 開発ブランチに入る
+$ git checkout develop
+
+### 開発ブランチをpullする
+$ git pull origin develop
+
+### 個人のブランチをマージする
+$ git merge charging/<>
+→macの場合) escの後:wqで上書き保存(vimで出てくるから)
+
+### 開発ブランチをpushする
+$ git push origin develop
+
+### !!!!!!必ず自分のブランチに戻る!!!!!!!!!!
+$ git checkout charging/<>
+
+------------------------------------------------------------------------------------------------------------------
+以下は個人のmacに仮想環境を立てている場合。立ててない場合は藤原に反映を確認してください
+
+### 開発環境に入る
+$ ssh UniFood
+$ cd code
+
+### 開発環境でpullをする
+$ git pull origin develop
+
+
+## gitの管理でミスをするのは当たり前、pullするのを忘れたりdevelopブランチで開発したり、、その時はまず連絡!!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
