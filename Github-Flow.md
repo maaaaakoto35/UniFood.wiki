@@ -3,7 +3,7 @@
 $ git pull origin charging/<>
 
 ### 変更を追加する
-$ git add .
+$ git add .\n
 $ git commit -m "[ブランチ名] 変更点"
 $ git push origin charging/<>
 変更点の例) fix index, add sql.......
