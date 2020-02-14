@@ -3,10 +3,10 @@
 $ git pull origin charging/<>
 
 ### 変更を追加する
-$ git add .\n
-$ git commit -m "[ブランチ名] 変更点"
-$ git push origin charging/<>
-変更点の例) fix index, add sql.......
+$ git add .<br>
+$ git commit -m "[ブランチ名] 変更点"<br>
+$ git push origin charging/<><br>
+変更点の例) fix index, add sql.......<br>
 
 ### 開発ブランチに入る
 $ git checkout develop
@@ -15,8 +15,8 @@ $ git checkout develop
 $ git pull origin develop
 
 ### 個人のブランチをマージする
-$ git merge charging/<>
-→macの場合) escの後:wqで上書き保存(vimで出てくるから)
+$ git merge charging/<><br>
+→macの場合) escの後:wqで上書き保存(vimで出てくるから)<br>
 
 ### 開発ブランチをpushする
 $ git push origin develop
@@ -28,7 +28,7 @@ $ git checkout charging/<>
 以下は個人のmacに仮想環境を立てている場合。立ててない場合は藤原に反映を確認してください
 
 ### 開発環境に入る
-$ ssh UniFood
+$ ssh UniFood<br>
 $ cd code
 
 ### 開発環境でpullをする
