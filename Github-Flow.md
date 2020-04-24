@@ -16,7 +16,7 @@ $ git pull origin develop
 
 ### 個人のブランチをマージする
 $ git merge charging/<><br>
-→macの場合) escの後:wqで上書き保存(vimで出てくるから)<br>
+$ git commit -m "[develop] merged by <>"
 
 ### 開発ブランチをpushする
 $ git push origin develop
