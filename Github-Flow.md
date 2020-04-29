@@ -29,7 +29,7 @@ $ git checkout charging/<>
 
 ### 開発環境に入る
 $ ssh UniFood<br>
-$ cd code
+$ cd /var/www/UniFood
 
 ### 開発環境でpullをする
 $ git pull origin develop
